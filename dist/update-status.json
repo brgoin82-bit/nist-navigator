@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-10T20:47:56.453Z",
-  "release": "Oct2026",
-  "sha256": "495f6a8c8528720debe82079a41d5e999597a08edfb9accda6e9a3e1e5231676",
-  "indexedRecords": 20399,
+  "checkedAt": "2026-12-11T07:06:18.633Z",
+  "release": "Nov2026",
+  "sha256": "48ef87329976fd312afa83cabe4f34d591c95d1618454c0b943e7fb58ed722bf",
+  "indexedRecords": 20422,
   "schedule": "Monthly: day 10 at 14:17 UTC"
 }
